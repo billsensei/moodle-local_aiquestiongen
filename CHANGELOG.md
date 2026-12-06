@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Documentation
+- Documentation only: added `CHANGES.md` for the latest changes.
+
 ### Tested
 - Install, upgrade, PHPUnit (162 tests) and Behat (13 scenarios) pass on Moodle 5.0.11, 5.1.8, 5.2.4 and 5.3.
 - The release zip (`local_aiquestiongen_v0.8.0.zip`) installs through Site administration > Plugins > Install

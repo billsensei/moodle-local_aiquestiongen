@@ -92,10 +92,10 @@ final class lang_test extends \advanced_testcase {
             foreach ($m[1] as $key) {
                 array_push($keys, $key, $key . '_help');
             }
-            // Mustache: {{#str}} key, local_aiquestiongen ... {{/str}}.
+            // Mustache templates name the key first, then the component, inside the str helper.
             preg_match_all('/\{\{#str\}\}\s*([A-Za-z0-9_:]+)\s*,\s*' . $component . '/', $code, $m);
             array_push($keys, ...$m[1]);
-            // JavaScript: getString('key', COMPONENT).
+            // JavaScript modules pass the key to getString along with the COMPONENT constant.
             preg_match_all("/getString\(\s*'([A-Za-z0-9_]+)'\s*,\s*COMPONENT/", $code, $m);
             array_push($keys, ...$m[1]);
         }

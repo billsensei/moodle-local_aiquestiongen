@@ -4,6 +4,7 @@ The latest changes only. The full history is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Unreleased
 - Documentation only: added `CHANGES.md` for the latest changes.
+- Tests only: reworded two comments in `tests/lang_test.php` that the code checker read as commented-out code.
 
 ## [0.8.2] - 2026-11-07
 
